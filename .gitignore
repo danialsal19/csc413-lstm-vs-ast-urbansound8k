@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset & preprocessed audio/features 
+data/
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.onnx
+*.h5
+*.hdf5

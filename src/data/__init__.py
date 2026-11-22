@@ -1,13 +1,31 @@
 from .urbansound8k import (
+    CLASS_NAMES,
+    NUM_CLASSES,
+    NUM_FOLDS,
+    SAFETY_CRITICAL_CLASSES,
+    FeatureConfig,
     UrbanSound8KDataset,
+    ast_feature_config,
+    feature_config_for,
     fit_feature_normalization,
     get_fold_split,
     get_recording_ids_by_fold,
+    lstm_feature_config,
+    resolve_urbansound8k_paths,
 )
 
 __all__ = [
+    "CLASS_NAMES",
+    "NUM_CLASSES",
+    "NUM_FOLDS",
+    "SAFETY_CRITICAL_CLASSES",
+    "FeatureConfig",
     "UrbanSound8KDataset",
+    "ast_feature_config",
+    "feature_config_for",
     "fit_feature_normalization",
     "get_fold_split",
     "get_recording_ids_by_fold",
+    "lstm_feature_config",
+    "resolve_urbansound8k_paths",
 ]

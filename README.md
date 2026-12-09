@@ -64,7 +64,7 @@ Its forward pass is:
 The project compares a custom LSTM trained from scratch with a pretrained AST fine-tuned for UrbanSound8K. Their parameter counts should be reported separately, distinguishing total parameters from trainable parameters.
 
 | Model | Total Parameters | Parameter Sources |
-|---|---:|---:|---|
+|---|---:|---:|
 | Custom LSTM | 594,442 | LSTM weights and biases, plus the classification layer |
 | AST | 86,196,490 | Pretrained Transformer parameters and the task-specific classification head; indicate whether the backbone is fully or partially fine-tuned |
 

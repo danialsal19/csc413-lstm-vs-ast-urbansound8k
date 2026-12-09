@@ -38,9 +38,9 @@ The proposed model contains:
 5. **Fully connected classification layer:** maps the pooled representation to 10 class logits.
 6. **Softmax (for interpretation):** converts logits to class probabilities. Training with standard cross-entropy uses logits directly.
 
-#### LSTM Forward Pass
+#### LSTM and AST Forward Pass
 
-//
+![LSTM and AST Architecture](images/Model_Architecture.png)
 
 ### 2. Audio Spectrogram Transformer (AST)
 
@@ -55,10 +55,6 @@ Its forward pass is:
 5. Use the classification-token representation as the learned audio representation.
 6. Pass the representation through a classification head to obtain 10 class logits.
 
-#### AST Forward Pass
-
-//
-
 ### Parameter Counts
 
 The project compares a custom LSTM trained from scratch with a pretrained AST fine-tuned for UrbanSound8K. Their parameter counts should be reported separately, distinguishing total parameters from trainable parameters.
@@ -70,11 +66,7 @@ The project compares a custom LSTM trained from scratch with a pretrained AST fi
 
 ### Test Examples
 
-| Example | True Class | Predicted Class | Outcome | Audio / Spectrogram |
-|---|---|---|---|---|
-| Successful example | TODO | TODO | Correct |  |
-| Unsuccessful example | TODO | TODO | Incorrect |  |
-
+![Test Examples](images/test_example.png)
 
 ---
 
@@ -161,7 +153,7 @@ Hyperparameters are selected based on validation performance rather than the hel
 ### Training Curve
 
 
-![Training and validation loss curves](figures/training_curve.png)
+![Training and validation loss curves](images/Training_Curve.png)
 
 //
 

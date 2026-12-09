@@ -239,17 +239,22 @@ The dataset's limited set of ten categories, class imbalance, recording conditio
 
 This project was completed by students in the Department of Computer Science at the University of Toronto.
 
-| Author | Contribution |
-|---|---|
-| Danial Saljoughian-Esfahani | Configured the pretrained Audio Spectrogram Transformer (AST) and GPU environment,  managed the computational resources
+
+Danial Saljoughian-Esfahani:
+Configured the pretrained Audio Spectrogram Transformer (AST) and GPU environment, managed the computational resources
 required for fine-tuning, and documented the AST architecture and experiments |
-| Arnav Nagzirkar | Established the shared code repository and logging
-infrastructure, buildt a unified benchmarking harness to evaluate both models on standardized
-metrics, aggregated the final results |
-| Harsh Mehta | Managing the UrbanSound8K dataset, implementing log-mel feature extraction and
-SpecAugment-style data augmentation |
-| Alex Yang | Designed and implemented the lightweight LSTM architecture, performed hyperparameter
-tuning on a dedicated validation set |
+
+
+Arnav Nagzirkar: 
+Established the shared code repository and logging infrastructure, built a unified benchmarking harness to evaluate both models on standardized
+metrics, aggregated the final results
+
+
+Harsh Mehta: 
+Managed the UrbanSound8K dataset, implemented log-mel feature extraction and SpecAugment-style data augmentation
+
+Alex Yang: 
+Designed and implemented the lightweight LSTM architecture, performed hyperparameter tuning on a dedicated validation set
 
 ---
 

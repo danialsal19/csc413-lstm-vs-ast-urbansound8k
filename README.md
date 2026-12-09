@@ -155,7 +155,6 @@ Hyperparameters are selected based on validation performance rather than the hel
 
 ![Training and validation loss curves](images/Training_Curve.png)
 
-//
 
 ---
 

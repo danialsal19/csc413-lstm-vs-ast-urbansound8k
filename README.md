@@ -163,7 +163,7 @@ Hyperparameters are selected based on validation performance rather than the hel
 
 ![Training and validation loss curves](figures/training_curve.png)
 
-
+//
 
 ---
 
@@ -272,15 +272,3 @@ tuning on a dedicated validation set |
 6. Barron, J. T. (2026). *A Fix for Softmax and Cross-Entropy.* Included in the original experimental motivation; corrected cross-entropy was not used in the final experiments.
 
 ---
-
-## Repository Setup
-
-**TODO:** Add the project's actual environment and execution instructions, including:
-
-- Python version
-- Dependency installation command or `requirements.txt` / environment file
-- Dataset download and expected directory structure
-- Commands to preprocess data, train each model, and evaluate results
-- Checkpoint locations and how to reproduce reported metrics
-
-These implementation details were not included in the project report and should be filled in from the repository itself.

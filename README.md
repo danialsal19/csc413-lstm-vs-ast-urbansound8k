@@ -191,7 +191,7 @@ The results suggest that the AST's self-attention mechanism can capture relation
 
 The LSTM still achieves 68.46% mean accuracy despite being trained from scratch. Its lighter architecture may be useful when compute, memory, or deployment resources are limited.
 
-The AST's advantage should not be interpreted as proof that the Transformer architecture alone is superior, since the AST was pretrained compared to the LSTM being trained from scratch. In addition, differences in initialization and available training data likely contribute to the performance gap.
+We don't think the AST model's better results means Transformers are better suited for the task, since the AST was pretrained compared to the LSTM being trained from scratch. In addition, differences in initialization and available training data likely contribute to the performance gap.
 
 The results of the experiment are reasonable. UrbanSound8K contains short recordings with background interference, variable recording conditions, and an uneven distribution of classes. The strict fold-based evaluation is also more challenging than a random split because related excerpts cannot appear in both training and testing.
 

@@ -70,14 +70,11 @@ The project compares a custom LSTM trained from scratch with a pretrained AST fi
 
 ### Test Examples
 
-Include two real examples from the held-out test fold(s): one correctly classified and one incorrectly classified. Use actual predictions from the final trained model.
-
 | Example | True Class | Predicted Class | Outcome | Audio / Spectrogram |
 |---|---|---|---|---|
-| Successful example | TODO | TODO | Correct | TODO: link to sample or spectrogram |
-| Unsuccessful example | TODO | TODO | Incorrect | TODO: link to sample or spectrogram |
+| Successful example | TODO | TODO | Correct |  |
+| Unsuccessful example | TODO | TODO | Incorrect |  |
 
-For each example, briefly explain which acoustic patterns may have helped or confused the model. Do not select examples from the training data.
 
 ---
 

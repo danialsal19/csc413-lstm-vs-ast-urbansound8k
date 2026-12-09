@@ -191,11 +191,9 @@ The results suggest that the AST's self-attention mechanism can capture relation
 
 The LSTM still achieves 68.46% mean accuracy despite being trained from scratch. Its lighter architecture may be useful when compute, memory, or deployment resources are limited.
 
-The AST's advantage should **not** be interpreted as proof that the Transformer architecture alone is superior: the AST was pretrained, whereas the LSTM was trained from scratch. Differences in initialization and available training data likely contribute to the performance gap.
+The AST's advantage should **not** be interpreted as proof that the Transformer architecture alone is superior, since the AST was pretrained compared to the LSTM being trained from scratch. In addition, differences in initialization and available training data likely contribute to the performance gap.
 
-### Why the Results Are Reasonable
-
-UrbanSound8K contains short recordings with background interference, variable recording conditions, and an uneven distribution of classes. The strict fold-based evaluation is also more challenging than a random split because related excerpts cannot appear in both training and testing.
+The results of the experiment are reasonable. UrbanSound8K contains short recordings with background interference, variable recording conditions, and an uneven distribution of classes. The strict fold-based evaluation is also more challenging than a random split because related excerpts cannot appear in both training and testing.
 
 Under these conditions, the LSTM provides a useful lightweight baseline, while the AST's stronger average accuracy and more consistent fold performance are plausible given its attention-based architecture and pretrained representations.
 
@@ -241,20 +239,16 @@ This project was completed by students in the Department of Computer Science at 
 
 
 Danial Saljoughian-Esfahani:
-Configured the pretrained Audio Spectrogram Transformer (AST) and GPU environment, managed the computational resources
-required for fine-tuning, and documented the AST architecture and experiments |
+Configured the pretrained Audio Spectrogram Transformer (AST) and GPU environment, and documented the AST architecture and experiments
 
 
-Arnav Nagzirkar: 
-Established the shared code repository and logging infrastructure, built a unified benchmarking harness to evaluate both models on standardized
-metrics, aggregated the final results
+Arnav Nagzirkar and Danial Saljoughian-Esfahani: 
+Established the shared code repository and logging infrastructure, configured the pretrained Audio Spectrogram Transformer (AST) and GPU environment, documented the AST architecture and experiments, and aggregated the final results.
 
 
-Harsh Mehta: 
-Managed the UrbanSound8K dataset, implemented log-mel feature extraction and SpecAugment-style data augmentation
-
-Alex Yang: 
-Designed and implemented the lightweight LSTM architecture, performed hyperparameter tuning on a dedicated validation set
+Harsh Mehta and Alex Yang: 
+Managed the UrbanSound8K dataset, implemented log-mel feature extraction and SpecAugment-style data augmentation, 
+designed and implemented the lightweight LSTM architecture, performed hyperparameter tuning on a dedicated validation set.
 
 ---
 
